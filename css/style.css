@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #ebf5fc;
+    
+}
+
+button{
+    height: 70px;
+    width: 250px;
+    margin: 0 30px;
+    font-size: 30px;
+    color: #5194cf;
+    border: none;
+    border-radius: 50px;
+    background: #ebf5fc;
+}
+
+.btn-1{
+    font-size: 25px;
+    box-shadow:  -6px -6px 10px rgb(255, 255, 255, 0.8),
+                 6px 6px 10px rgba(0, 0, 0, 0.2);
+                 cursor: pointer;
+}
+
+.btn-1:focus{
+    font-size: 24px;
+    box-shadow: inset -4px -4px 88px rgb(255, 255, 255, 0.5),
+    inset 8px 8px 16px rgba(0, 0, 0,0.1);
+}
+
+.btn-2{
+    font-size: 24px;
+    box-shadow: inset -4px -4px 88px rgb(255, 255, 255, 0.5),
+                inset 8px 8px 16px rgba(0, 0, 0,0.1);
+                
+}
+
+.btn-2:focus{
+    font-size: 25px;
+    box-shadow:  -6px -6px 10px rgb(255, 255, 255, 0.8),
+                 6px 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+
